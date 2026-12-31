@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an Appointment | Eden Revive</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="index.html"><img src="IMG/image.png" alt="">Eden Revive</a>
+<nav><a href="store.html">Store</a><a href="events.html">Events</a><a href="about-us.html">About Us</a><a href="contact.html">Contact Us</a></nav>
+<a class="btn dark" href="book.html">Book an Appointment</a>
+</header>
+<main>
+<section class="intro"><h1>Book an Appointment</h1><p>Choose a service and a time that suits you.</p></section><section><form id="f"><h3>1. Service</h3><div class="grid"><label class="pick"><input type="radio" name="s" required> Wellness Consultation, 45 min</label><label class="pick"><input type="radio" name="s" required> Detox Plan Review, 30 min</label><label class="pick"><input type="radio" name="s" required> General Inquiry, 15 min</label></div><h3>2. Date and time</h3><label>Date <input type="date" id="d" required></label><p>We do not take bookings on the Sabbath (Saturday).</p><div class="grid"><label class="pick"><input type="radio" name="t" required> 9:00 AM</label><label class="pick"><input type="radio" name="t" required> 10:30 AM</label><label class="pick"><input type="radio" name="t" required> 1:00 PM</label><label class="pick"><input type="radio" name="t" required> 2:30 PM</label><label class="pick"><input type="radio" name="t" required> 4:00 PM</label></div><h3>3. Your details</h3><label>Full name <input required autocomplete="name"></label><label>Email <input type="email" required autocomplete="email"></label><label>Notes <textarea rows="3"></textarea></label><button class="btn green">Request appointment</button><p id="m" role="status"></p></form></section><script>
+const d=document.getElementById('d'),n=new Date();
+d.min=new Date(n-n.getTimezoneOffset()*60000).toISOString().slice(0,10);
+d.addEventListener('input',()=>d.setCustomValidity(d.value&&new Date(d.value+'T12:00').getDay()===6?'Please choose a day other than Saturday.':''));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('m').textContent='Online booking is not connected yet, so this request was not sent.'});
+</script>
+</main>
+<footer>
+<div><a class="brand" href="index.html"><img src="IMG/image.png" alt="">Eden Revive</a><p>Entering Health’s Paradise. A Seventh-day Adventist health ministry.</p></div>
+<div><h4>Store</h4><a href="store.html#packs">Detox Packs</a><a href="store.html#items">Individual Items</a></div>
+<div><h4>Company</h4><a href="index.html">Home</a><a href="events.html">Events</a><a href="about-us.html">About Us</a><a href="contact.html">Contact Us</a></div>
+<p class="copy">© 2027 Eden Revive</p>
+</footer>
+</body>
+</html>

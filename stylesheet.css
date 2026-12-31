@@ -1,0 +1,24 @@
+:root{--forest:#176f37;--leaf:#67bd45;--lime:#bad748;--navy:#0a2e4a;--paper:#fbfcf9;--mist:#eef3ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.6 Inter,sans-serif;color:var(--navy);background:var(--paper)}
+h1,h2,h3{font-family:"Instrument Serif",serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5rem)}h2{font-size:2.4rem;margin-bottom:1.5rem}h3{font-size:1.6rem;margin:.8rem 0 .4rem}
+em{color:var(--forest)}a{color:inherit}img{max-width:100%}
+.top{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 4vw}
+.brand{display:flex;gap:.5rem;align-items:center;font-weight:600;text-decoration:none}.brand img{width:34px}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem}nav a{text-decoration:none}nav a:hover,nav [aria-current]{color:var(--forest);text-decoration:underline}
+.btn{display:inline-block;border:0;border-radius:99px;padding:.7rem 1.4rem;font:500 1rem Inter,sans-serif;text-decoration:none;cursor:pointer}
+.dark{background:var(--navy);color:#fff}.green{background:var(--forest);color:#fff}.lime{background:var(--lime);color:var(--navy)}
+section{padding:3.5rem 6vw;max-width:1200px;margin:auto}
+.intro{text-align:center}.intro p{margin:1rem auto;max-width:34rem}
+.arch{width:min(300px,80%);margin:3rem auto 0;padding:4rem 2.5rem;background:var(--mist);border-radius:200px 200px 16px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.card{background:#fff;border:1px solid #e3e9df;border-radius:18px;padding:1.3rem}.card small{color:var(--forest)}
+.art{height:150px;border-radius:12px;background:var(--mist) url("IMG/image.png") center/70px no-repeat}
+.band{background:var(--navy);color:#fff;border-radius:24px;margin:2rem 4vw}.band p{margin-bottom:1.5rem}
+form label{display:block;margin:.8rem 0}
+input:not([type=radio]),textarea{display:block;width:100%;padding:.7rem;border:1px solid #c5d1c0;border-radius:10px;font:inherit}
+form .pick{margin:0;padding:1rem;border:1px solid #c5d1c0;border-radius:12px;background:#fff}.pick:has(:checked){border-color:var(--forest);background:var(--mist)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;padding:3rem 6vw;background:var(--mist)}
+footer div>a{display:block}footer h4{color:var(--forest)}.copy{grid-column:1/-1;font-size:.85rem}
